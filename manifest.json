@@ -1,0 +1,25 @@
+{
+  "name": "Pac-Man Atari 2600",
+  "short_name": "Pac-Man 2600",
+  "description": "Recriação clássica do Pac-Man do Atari 2600 com player de música integrado.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#050814",
+  "theme_color": "#090e24",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
